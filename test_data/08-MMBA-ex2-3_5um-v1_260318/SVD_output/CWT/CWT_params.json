@@ -1,0 +1,27 @@
+{
+  "Unnamed_Section": {
+    "source": "svd",
+    "wls": [
+      575,
+      590,
+      655
+    ],
+    "svd_comp": [
+      0
+    ],
+    "guess_wns": [
+      18,
+      30,
+      42
+    ],
+    "tlim0": 1,
+    "tlim1": 30,
+    "wavelet": "cmor1.0-1.0",
+    "freq_avoid_DC_factor": 1,
+    "wl_sm_window": 10,
+    "n_scales": 128,
+    "trig_filter_COI": true,
+    "peak_find_range_wn": 3,
+    "trig_fit_fix_bg0": false
+  }
+}

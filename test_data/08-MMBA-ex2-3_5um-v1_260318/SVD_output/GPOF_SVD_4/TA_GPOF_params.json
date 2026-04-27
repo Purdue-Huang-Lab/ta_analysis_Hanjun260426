@@ -1,0 +1,13 @@
+{
+  "Unnamed_Section": {
+    "WL_of_interest": "SVD",
+    "WL_sm_range": 10,
+    "tlims": [
+      1,
+      20
+    ],
+    "t_even_mode": "interpolate",
+    "trig_include_bg": true,
+    "n_WNs": 3
+  }
+}

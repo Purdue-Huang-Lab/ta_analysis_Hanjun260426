@@ -1,0 +1,51 @@
+{
+  "params_read": {
+    "source": "wl",
+    "svd_comps": [
+      0,
+      1
+    ],
+    "tlim0": 1,
+    "tlim1": 20,
+    "t_even_mode": "interpolate",
+    "t_interp_dt_mode": "median",
+    "t_even_tor": 0.2
+  },
+  "params_FFT": {
+    "fft_plot_max_wn": 100
+  },
+  "params_STFT": {
+    "stft_window_t": 6,
+    "stft_hop_t": 1.5
+  },
+  "params_STFT_fit": {
+    "fit_wn_guess": [
+      25,
+      50
+    ],
+    "fit_p0": [
+      1,
+      10,
+      0
+    ],
+    "fit_lb": [
+      0,
+      0,
+      -1e-05
+    ],
+    "fit_hb": [
+      Infinity,
+      Infinity,
+      1e-05
+    ],
+    "fit_end_buffer": 1,
+    "fit_wl_of_interest": [
+      540,
+      570
+    ],
+    "fit_wl_sm_range": 5,
+    "fit_svd_comp_of_interest": [
+      0
+    ]
+  }
+}

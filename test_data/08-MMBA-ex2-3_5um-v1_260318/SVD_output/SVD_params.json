@@ -1,0 +1,21 @@
+{
+  "data_params": {
+    "tlims": [
+      1,
+      2000
+    ],
+    "wllims": [
+      520,
+      680
+    ]
+  },
+  "svd_params": {
+    "t_pref_factor": 3,
+    "cutoff_mode": [
+      "N",
+      5
+    ],
+    "flip_sign_method": null,
+    "trig_fft": true
+  }
+}

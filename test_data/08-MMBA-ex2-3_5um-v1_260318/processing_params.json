@@ -1,0 +1,40 @@
+{
+  "read_config": {
+    "dir_in": "F:/Git/TA_analysis/test_data",
+    "f_in": [
+      "F:/Git/TA_analysis/test_data/08-MMBA-ex2-3_5um-v1_1_298_dToverT.csv",
+      "F:/Git/TA_analysis/test_data/08-MMBA-ex2-3_5um-v1_2_220_dToverT.csv"
+    ],
+    "fname": "08-MMBA-ex2-3_5um-v1",
+    "index_order": "wl_t",
+    "dir_out": "F:/Git/TA_analysis/test_data\\08-MMBA-ex2-3_5um-v1_260318"
+  },
+  "process_config": {
+    "wl_lims": [
+      500,
+      700
+    ],
+    "t_lims": null,
+    "trig_flipper": false,
+    "chirp_method": "auto",
+    "chirp_t_lim": 60,
+    "chirp_wl_lim": [
+      510,
+      690
+    ],
+    "bg_buffer": null,
+    "sm_wl_sigma": 1,
+    "sm_t_sigma": null,
+    "trig_remove": false,
+    "t_to_remove": [
+      15.35,
+      15.5,
+      15.65,
+      15.8,
+      15.95,
+      16.1,
+      16.25,
+      16.4
+    ]
+  }
+}
